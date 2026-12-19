@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&display=swap');
+body{font-family:"Bree Serif", sans-serif; background:#FFFBFF;}
+*{scroll-behavior:smooth;}
+
+/* Navbar - Simple */
+.navbar_background{background-color:#800080 !important; padding:10px 15px !important; position:sticky !important; top:0; z-index:1000; box-shadow:0 2px 8px rgba(0,0,0,0.2);}
+.logo-text{font-weight:bold; font-size:19px; margin-left:8px;}
+.style{color:white !important; font-size:14px; margin:0 3px; padding:7px 12px !important; border-radius:8px;}
+.style:hover{background:rgba(255,255,255,0.2) !important;}
+.emergency-btn{background:#D90429 !important; border-radius:8px !important;}
+.round-image{width:42px; height:42px; border-radius:50%; object-fit:cover;}
+
+/* Hero */
+.background-container{background-image:url("https://wallpaperaccess.com/full/4113244.jpg"); height:100vh; background-size:cover; background-position:center;}
+.banner-card{background:white; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.15); margin:15px;}
+.hospital_name{color:#800080; font-size:34px; font-weight:bold;}
+.tag_line{color:#800080; font-size:15px;}
+.hero-sub{color:#555; font-size:14px;}
+.Appointment_button{color:white; background-color:#800080; width:145px; height:48px; border:none; border-radius:8px; font-weight:600;}
+.Appointment_button:hover{background-color:#5c005c; cursor:pointer;}
+.View_button{color:#800080; background-color:white; width:145px; height:48px; border:2px solid #800080; border-radius:8px; font-weight:600;}
+.View_button:hover{background-color:#800080; color:white; cursor:pointer;}
+
+/* Headings */
+.heading,.department-heading,.service-heading,.section-heading,.optimizer-heading{color:#800080; font-size:30px; font-weight:bold;}
+.description{color:#444; font-size:14px; line-height:1.6;}
+.list_head{font-size:20px; color:#800080; font-weight:bold; margin-top:15px;}
+.list{color:#444; font-size:14px; margin-bottom:4px;}
+.about-main-img{width:100%; height:320px; object-fit:cover; border-radius:12px;}
+
+/* Cards - Natural, not too perfect */
+.doctor-card,.department-card,.card-ser,.choose-card,.contact-card{background:white; border:1px solid #eee; border-radius:12px; box-shadow:0 3px 12px rgba(0,0,0,0.08); transition:0.3s;}
+.doctor-card:hover,.department-card:hover,.card-ser:hover,.choose-card:hover{box-shadow:0 8px 20px rgba(128,0,128,0.15); margin-top:-4px;}
+.doctor-card-image{width:100%; height:250px; object-fit:cover; border-radius:10px;}
+.doctor-name{color:#800080; font-size:20px; font-weight:bold; margin-top:10px;}
+.doc-specialization,.details{color:#555; font-size:13px;}
+.dept-img,.ser-img,.choose-img,.contact-img{width:100%; height:160px; object-fit:cover; border-radius:10px;}
+.icon-head,.ser-head,.choose-heading,.address-head{color:#800080; font-size:19px; font-weight:bold; margin-top:10px;}
+.icon-description,.choose-discription,.address-des{color:#555; font-size:13px;}
+.learn-button{color:#800080; background:white; width:130px; height:42px; border:2px solid #800080; border-radius:8px; font-weight:600;}
+.learn-button:hover{background:#800080; color:white; cursor:pointer;}
+
+/* Route Optimizer */
+.route-optimizer{background:#FFF0F5;}
+.optimizer-description{color:#444; font-size:14px;}
+.label-text{color:#800080; font-weight:bold; font-size:14px;}
+.route-text{height:48px !important; border-radius:8px !important; border:1px solid #ccc !important;}
+.optimizer-box{border-radius:12px !important;}
+.why-choose-us{background:#F9F2FF;}
+.contact-us{background:#F9F2FF;}
+
+/* Visual Route - Simple but stylish */
+.route-result-box{display:none; background:#2D1B2E; border-radius:12px; color:white;}
+.visual-route{display:flex; align-items:flex-start; justify-content:center; flex-wrap:wrap; gap:4px; margin:12px 0;}
+.route-node{display:flex; flex-direction:column; align-items:center; width:88px;}
+.node-img-wrap{position:relative; width:62px; height:62px;}
+.node-img{width:62px; height:62px; border-radius:50%; object-fit:cover; border:3px solid var(--node-color);}
+.node-emoji{position:absolute; bottom:-4px; right:-4px; background:white; width:24px; height:24px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:14px;}
+.node-label{font-size:11px; font-weight:bold; margin-top:6px; color:white;}
+.node-badge{font-size:9px; background:var(--node-color); color:white; padding:2px 7px; border-radius:10px; margin-top:3px;}
+.route-arrow{display:flex; flex-direction:column; align-items:center; color:#7CFC9A; font-size:20px; font-weight:bold; margin-top:16px;}
+.arrow-dist{font-size:9px; color:#FFD700; background:rgba(255,255,255,0.15); padding:1px 5px; border-radius:8px;}
+.route-stats{background:rgba(255,255,255,0.08); border-radius:10px; padding:10px;}
+.route-stats h3{color:#FFD700; margin:0;}
